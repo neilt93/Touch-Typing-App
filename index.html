@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Typing Overlay</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="toolbar">
+      <div class="left">
+        <label class="switch">
+          <input type="checkbox" id="modeToggle">
+          <span class="slider"></span>
+        </label>
+        <span id="modeLabel">Overlay mode</span>
+      </div>
+      <div class="right">
+        <label><input type="checkbox" id="trackingToggle" checked> Track only when typing</label>
+        <button id="resetBtn">Reset</button>
+        <button id="exportBtn">Export</button>
+        <span class="sep"></span>
+        <button id="clickThroughBtn" title="Make window ignore mouse (Ctrl+Shift+O to toggle)">Click-through</button>
+        <select id="cornerSelect" title="Move window to corner">
+          <option value="top-right">Top right</option>
+          <option value="top-left">Top left</option>
+          <option value="bottom-right">Bottom right</option>
+          <option value="bottom-left">Bottom left</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="canvas-wrap">
+        <svg id="keyboard" viewBox="0 0 960 340" preserveAspectRatio="xMidYMid meet" aria-label="Keyboard overlay"></svg>
+        <div id="overlayHint">Click a text field to start typing</div>
+      </section>
+
+      <section class="side">
+        <div class="panel">
+          <h3>Live metrics</h3>
+          <div class="metrics" id="liveMetrics"></div>
+        </div>
+        <div class="panel">
+          <h3>Trouble spots</h3>
+          <div id="troubleKeys"></div>
+          <div id="troubleWords"></div>
+        </div>
+      </section>
+    </main>
+
+    <section class="practice">
+      <h3>Practice area</h3>
+      <textarea id="practiceArea" rows="6" placeholder="Type here to see the overlay react and collect analytics..."></textarea>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+  <noscript>This app requires JavaScript.</noscript>
+  
+</body>
+</html>
+
+

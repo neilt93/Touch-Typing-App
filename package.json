@@ -1,0 +1,18 @@
+{
+  "name": "typing-overlay-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.js",
+  "description": "Desktop overlay for typing analytics with on-screen keyboard.",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "postinstall": "electron --version >NUL 2>&1 || echo If 'electron' fails, try: npm i"
+  },
+  "devDependencies": {
+    "electron": "^31.3.0"
+  }
+}
+
+
